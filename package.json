@@ -30,14 +30,14 @@
     "clean": "pnpm -r clean"
   },
   "devDependencies": {
-    "@types/node": "^22.10.5",
+    "@types/node": "^22.20.8",
     "commonmark": "^0.31.2",
-    "markdown-it": "^15.0.3",
-    "marked": "^18.1.1",
+    "markdown-it": "^15.1.0",
+    "marked": "^18.4.2",
     "snarkdown": "^2.0.0",
     "typescript": "^5.9.3",
     "vitepress": "^1.6.4",
-    "vue": "^3.5.13",
-    "vue-tsc": "^3.3.13"
+    "vue": "^3.5.47",
+    "vue-tsc": "^3.4.3"
   }
 }
